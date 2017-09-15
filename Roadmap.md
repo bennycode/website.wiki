@@ -1,0 +1,12 @@
+- [ ] Database Migration (created_at, updated_at)
+- [ ] ORM (Objection.js)
+- [ ] ORM BaseModel (updated_at)
+- [ ] Playlist Relationship with Categories
+- [ ] Video Relationship with Playlists
+- [ ] React Routes to navigate between Categories, Playlists & Videos
+- [ ] Login with Google
+- [ ] users in database
+- [ ] Access Control List (ACL)
+- [ ] JSON Web Token
+- [ ] Database reference with authors
+- [ ] ESLint (#linting #utility)
