@@ -4,6 +4,7 @@
 - [ ] Playlist Relationship with Categories
 - [ ] Video Relationship with Playlists
 - [ ] React Routes to navigate between Categories, Playlists & Videos
+- [ ] Managing application state using Redux
 - [ ] Login with Google
 - [ ] users in database
 - [ ] Access Control List (ACL)
