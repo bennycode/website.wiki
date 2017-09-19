@@ -1,6 +1,9 @@
-- [ ] Database Migration (created_at, updated_at)
+- [ ] Outsourcing `db.js`
 - [ ] ORM (Objection.js)
+- [ ] Get categories with ORM
+- [ ] Database Migration (created_at, updated_at)
 - [ ] ORM BaseModel (updated_at)
+- [ ] Playlist Migration
 - [ ] Playlist Relationship with Categories
 - [ ] Video Relationship with Playlists
 - [ ] React Routes to navigate between Categories, Playlists & Videos
