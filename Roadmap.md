@@ -1,4 +1,4 @@
-- [ ] Outsourcing `db.js`
+- [ ] Outsourcing `db.js` ([Knex, your SQL best friend][1])
 - [ ] ORM (Objection.js)
 - [ ] Get categories with ORM
 - [ ] Database Migration (created_at, updated_at)
@@ -14,3 +14,5 @@
 - [ ] JSON Web Token
 - [ ] Database reference with authors
 - [ ] ESLint (#linting #utility)
+
+[1]: http://www.dancorman.com/knex-your-sql-best-friend/
