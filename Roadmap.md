@@ -1,4 +1,4 @@
-- [ ] Outsourcing `db.js` ([Knex, your SQL best friend][1])
+- [X] Outsourcing `db.js` ([Knex, your SQL best friend][1])
 - [ ] ORM (Objection.js)
 - [ ] Get categories with ORM
 - [ ] Database Migration (created_at, updated_at)
