@@ -3,6 +3,7 @@
 - [ ] Get categories with ORM
 - [ ] Database Migration (created_at, updated_at)
 - [ ] ORM BaseModel (updated_at)
+- [ ] Securely exit server on `SIGINT` ([Correctly Stop Your hapi Server](https://futurestud.io/tutorials/hapi-how-to-correctly-stop-your-server-and-close-existing-connections))
 - [ ] Playlist Migration
 - [ ] Playlist Relationship with Categories
 - [ ] Video Relationship with Playlists
