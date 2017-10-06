@@ -1,6 +1,6 @@
-- [X] Outsourcing `db.js` ([Knex, your SQL best friend][1])
-- [ ] ORM (Objection.js)
-- [ ] Get categories with ORM
+- [x] Outsourcing `db.js` ([Knex, your SQL best friend][1])
+- [x] ORM (Objection.js)
+- [x] Get categories with ORM
 - [ ] Database Migration (created_at, updated_at)
 - [ ] ORM BaseModel (updated_at)
 - [ ] Securely exit server on `SIGINT` ([Correctly Stop Your hapi Server](https://futurestud.io/tutorials/hapi-how-to-correctly-stop-your-server-and-close-existing-connections))
