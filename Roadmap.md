@@ -4,6 +4,8 @@
 - [ ] Database Migration (created_at, updated_at)
 - [ ] ORM BaseModel (updated_at)
 - [ ] Create `src/backend`, `src/frontend` and `src/static`
+- [ ] Cache-Manifest (MyDealz)
+- [ ] Colored top bar (Admin page)
 - [ ] Introduce TypeScript for `src/backend`
 - [ ] Securely exit server on `SIGINT` ([Correctly Stop Your hapi Server](https://futurestud.io/tutorials/hapi-how-to-correctly-stop-your-server-and-close-existing-connections))
 - [ ] Single `routes` configuration
