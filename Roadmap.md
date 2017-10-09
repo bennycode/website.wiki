@@ -3,7 +3,7 @@
 - [x] Get categories with ORM
 - [x] Database Migration (created_at, updated_at)
 - [x] ORM BaseModel (updated_at)
-- [ ] Create `src/backend`, `src/frontend` and `src/static`
+- [x] Create `src/backend`, `src/frontend` and `src/static`
 - [ ] WebStorm project setup
 - [ ] Cache database results
 - [ ] Cache-Manifest (MyDealz)
