@@ -1,9 +1,10 @@
 - [x] Outsourcing `db.js` ([Knex, your SQL best friend][1])
 - [x] ORM (Objection.js)
 - [x] Get categories with ORM
-- [ ] Database Migration (created_at, updated_at)
-- [ ] ORM BaseModel (updated_at)
+- [x] Database Migration (created_at, updated_at)
+- [x] ORM BaseModel (updated_at)
 - [ ] Create `src/backend`, `src/frontend` and `src/static`
+- [ ] WebStorm project setup
 - [ ] Cache database results
 - [ ] Cache-Manifest (MyDealz)
 - [ ] Colored top bar (Admin page)
