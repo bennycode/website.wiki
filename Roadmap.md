@@ -4,7 +4,7 @@
 - [x] Database Migration (created_at, updated_at)
 - [x] ORM BaseModel (updated_at)
 - [x] Create `src/backend`, `src/frontend` and `src/static`
-- [ ] WebStorm project setup
+- [x] WebStorm project setup
 - [ ] Cache database results
 - [ ] Cache-Manifest (MyDealz)
 - [ ] Colored top bar (Admin page)
