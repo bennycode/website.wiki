@@ -4,6 +4,7 @@
 - [ ] Database Migration (created_at, updated_at)
 - [ ] ORM BaseModel (updated_at)
 - [ ] Create `src/backend`, `src/frontend` and `src/static`
+- [ ] Cache database results
 - [ ] Cache-Manifest (MyDealz)
 - [ ] Colored top bar (Admin page)
 - [ ] Introduce TypeScript for `src/backend`
