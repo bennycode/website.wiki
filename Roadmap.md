@@ -9,7 +9,7 @@
 - [x] Cache database results
 - [ ] Cache-Manifest (MyDealz)
 - [x] Colored top bar (Admin page)
-- [ ] Securely exit server on `SIGINT` ([Correctly Stop Your hapi Server](https://futurestud.io/tutorials/hapi-how-to-correctly-stop-your-server-and-close-existing-connections))
+- [x] Securely exit server on `SIGINT` ([Correctly Stop Your hapi Server](https://futurestud.io/tutorials/hapi-how-to-correctly-stop-your-server-and-close-existing-connections))
 - [ ] Single `routes` configuration
 - [ ] Playlist Migration
 - [ ] Playlist Relationship with Categories
