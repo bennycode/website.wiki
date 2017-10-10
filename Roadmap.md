@@ -8,7 +8,7 @@
 - [ ] Introduce TypeScript for `src/backend`
 - [x] Cache database results
 - [ ] Cache-Manifest (MyDealz)
-- [ ] Colored top bar (Admin page)
+- [x] Colored top bar (Admin page)
 - [ ] Securely exit server on `SIGINT` ([Correctly Stop Your hapi Server](https://futurestud.io/tutorials/hapi-how-to-correctly-stop-your-server-and-close-existing-connections))
 - [ ] Single `routes` configuration
 - [ ] Playlist Migration
