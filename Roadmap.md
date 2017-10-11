@@ -21,6 +21,6 @@
 - [ ] Access Control List (ACL)
 - [ ] JSON Web Token
 - [ ] Database reference with authors
-- [ ] ESLint (#linting #utility)
+- [x] Prettier & ESLint (#linting #utility)
 
 [1]: http://www.dancorman.com/knex-your-sql-best-friend/
