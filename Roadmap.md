@@ -11,13 +11,14 @@
 - [x] Colored top bar (Admin page)
 - [x] Securely exit server on `SIGINT` ([Correctly Stop Your hapi Server](https://futurestud.io/tutorials/hapi-how-to-correctly-stop-your-server-and-close-existing-connections))
 - [ ] Single `routes` configuration
-- [ ] Playlist Migration
-- [ ] Playlist Relationship with Categories
+- [x] Playlist Migration
+- [x] Playlist Relationship with Categories
 - [ ] Video Relationship with Playlists
-- [ ] React Routes to navigate between Categories, Playlists & Videos
+- [x] React Routes to navigate between Categories, Playlists & Videos
 - [ ] Managing application state using Redux
+- [ ] Managing [Browser History](https://stackoverflow.com/questions/30915173/react-router-go-back-a-page-how-do-you-configure-history)
 - [ ] Login with Google
-- [ ] users in database
+- [ ] Save users in local database
 - [ ] Access Control List (ACL)
 - [ ] JSON Web Token
 - [ ] Database reference with authors
