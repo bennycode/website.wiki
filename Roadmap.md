@@ -13,11 +13,13 @@
 - [ ] Single `routes` configuration
 - [x] Playlist Migration
 - [x] Playlist Relationship with Categories
-- [ ] Video Relationship with Playlists
+- [ ] Video Relationship with Playlists (and others, many-to-many)
+- [ ] Isomorph application (Next.js)
 - [x] React Routes to navigate between Categories, Playlists & Videos
 - [x] Managing application state using Redux
 - [ ] Managing [Browser History](https://stackoverflow.com/questions/30915173/react-router-go-back-a-page-how-do-you-configure-history)
 - [ ] Adding an error boundary to tree to customize error handling behavior ([Error Handling in React 16](https://reactjs.org/blog/2017/07/26/error-handling-in-react-16.html))
+- [ ] OpenGraph data
 - [ ] Login with Google
 - [ ] Save users in local database
 - [ ] Access Control List (ACL)
