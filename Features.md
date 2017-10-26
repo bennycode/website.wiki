@@ -1,0 +1,5 @@
+- [ ] Automatically create table of contents (TOC) from Markdown content
+- [ ] Embed code snippets
+- [ ] Template for scripts (enter your specific values and get dynamically created scripts)
+- [ ] Support quizzes
+- [ ] Support cheat sheets
