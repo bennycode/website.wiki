@@ -27,6 +27,7 @@
 - [ ] Database reference with authors
 - [x] Prettier & ESLint (#linting #utility)
 - [ ] Error reporting (https://sentry.io/)
+- [ ] Internationalize React app (https://github.com/yahoo/react-intl)
 - [ ] Translation (https://lingohub.com/)
 
 [1]: http://www.dancorman.com/knex-your-sql-best-friend/
