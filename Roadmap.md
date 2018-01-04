@@ -19,6 +19,17 @@
 - [x] Managing application state using Redux
 - [ ] Managing [Browser History](https://stackoverflow.com/questions/30915173/react-router-go-back-a-page-how-do-you-configure-history)
 - [ ] Adding an error boundary to tree to customize error handling behavior ([Error Handling in React 16](https://reactjs.org/blog/2017/07/26/error-handling-in-react-16.html))
+- [ ] Performance Optimization
+  - [ ] [Code Splitting](https://reactjs.org/docs/code-splitting.html)
+  - [ ] [Dead Code Elimination](https://reactjs.org/docs/optimizing-performance.html#use-the-production-build)
+  - [ ] [babel-minify](https://github.com/babel/minify)
+  - [ ] [css-loader minimize](https://github.com/webpack-contrib/css-loader#minimize)
+  - [ ] [tree shaking](https://webpack.js.org/guides/tree-shaking/)
+  - [ ] [CommonsChunkPlugin](https://webpack.js.org/plugins/commons-chunk-plugin/)
+  - [ ] [HashedModuleIdsPlugin](https://webpack.js.org/plugins/hashed-module-ids-plugin/)
+  - [ ] [Webpack 3 Scope Hoisting](https://medium.com/webpack/webpack-3-official-release-15fd2dd8f07b)
+  - [ ] [lodash-webpack-plugin](https://github.com/lodash/lodash-webpack-plugin)
+  - [ ] [Optimize moment.js usage](https://github.com/jmblog/how-to-optimize-momentjs-with-webpack)
 - [ ] OpenGraph data
 - [ ] Login with Google
 - [ ] Save users in local database
