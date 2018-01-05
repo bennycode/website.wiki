@@ -30,6 +30,7 @@
   - [ ] [Webpack 3 Scope Hoisting](https://medium.com/webpack/webpack-3-official-release-15fd2dd8f07b)
   - [ ] [lodash-webpack-plugin](https://github.com/lodash/lodash-webpack-plugin)
   - [ ] [Optimize moment.js usage](https://github.com/jmblog/how-to-optimize-momentjs-with-webpack)
+- [ ] Travis: Deploy to Heroku only on tags or specified branch
 - [ ] OpenGraph data
 - [ ] Login with Google
 - [ ] Save users in local database
