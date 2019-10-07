@@ -599,7 +599,7 @@ alter table "categories" add column "created_at" datetime not null default CURRE
 yarn add --dev babel-jest jest raf react-test-renderer redux-mock-store
 ```
 
-## Internals of Heroku
+## Characteristics of Heroku
 
 Machines (dynos) restart after 1 day and lose data on restart.
 
