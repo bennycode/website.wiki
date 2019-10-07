@@ -598,3 +598,11 @@ alter table "categories" add column "created_at" datetime not null default CURRE
 ```bash
 yarn add --dev babel-jest jest raf react-test-renderer redux-mock-store
 ```
+
+## Internals of Heroku
+
+Machines (dynos) restart after 1 day and lose data on restart.
+
+Sources:
+- "The Heroku filesystem is ephemeral - that means that any changes to the filesystem whilst the dyno is running only last until that dyno is shut down or restarted. Each dyno boots with a clean copy of the filesystem from the most recent deploy.", https://help.heroku.com/K1PPS2WM/why-are-my-file-uploads-missing-deleted
+- "Dynos running on Heroku are cycled at least once per day", https://devcenter.heroku.com/changelog-items/354
